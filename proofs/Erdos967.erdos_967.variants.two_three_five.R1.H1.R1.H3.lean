@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos967_erdos_967_variants_two_three_five_R1_H1_R1
+
+theorem OMA.solution : OMA.R_Erdos967_erdos_967_variants_two_three_five_R1_H1_R1.H3 := by
+  exact OMA.R_Erdos967_erdos_967_variants_two_three_five_R1_H1_R1.tower
