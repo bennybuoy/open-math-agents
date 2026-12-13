@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos936_erdos_936_variants_two_pow_add_one_R1_H2_R3
+
+theorem OMA.solution : OMA.R_Erdos936_erdos_936_variants_two_pow_add_one_R1_H2_R3.H1 := by
+  exact OMA.R_Erdos936_erdos_936_variants_two_pow_add_one_R1_H2_R3.selection
