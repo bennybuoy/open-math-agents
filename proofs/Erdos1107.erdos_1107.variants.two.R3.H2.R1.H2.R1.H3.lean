@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos1107_erdos_1107_variants_two_R3_H2_R1_H2_R1
+
+theorem OMA.solution : OMA.R_Erdos1107_erdos_1107_variants_two_R3_H2_R1_H2_R1.H3 := by
+  exact OMA.R_Erdos1107_erdos_1107_variants_two_R3_H2_R1_H2_R1.count_identity
