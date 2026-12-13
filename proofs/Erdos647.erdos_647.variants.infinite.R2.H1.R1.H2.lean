@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos647_erdos_647_variants_infinite_R2_H1_R1
+
+theorem OMA.solution : OMA.R_Erdos647_erdos_647_variants_infinite_R2_H1_R1.H2 := by
+  exact OMA.R_Erdos647_erdos_647_variants_infinite_R2_H1_R1.divisor_budget
