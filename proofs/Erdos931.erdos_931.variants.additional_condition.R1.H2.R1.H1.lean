@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos931_erdos_931_variants_additional_condition_R1_H2_R1
+
+theorem OMA.solution : OMA.R_Erdos931_erdos_931_variants_additional_condition_R1_H2_R1.H1 := by
+  exact OMA.R_Erdos931_erdos_931_variants_additional_condition_R1_H2_R1.first_multiple
