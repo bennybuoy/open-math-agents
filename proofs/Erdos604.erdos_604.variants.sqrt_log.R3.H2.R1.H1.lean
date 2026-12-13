@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos604_erdos_604_variants_sqrt_log_R3_H2_R1
+
+theorem OMA.solution : OMA.R_Erdos604_erdos_604_variants_sqrt_log_R3_H2_R1.H1 := by
+  exact OMA.R_Erdos604_erdos_604_variants_sqrt_log_R3_H2_R1.counting
