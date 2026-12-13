@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos654_erdos_654_variants_general_position_R2_H2_R1
+
+theorem OMA.solution : OMA.R_Erdos654_erdos_654_variants_general_position_R2_H2_R1.H1 := by
+  exact OMA.R_Erdos654_erdos_654_variants_general_position_R2_H2_R1.second_moment
