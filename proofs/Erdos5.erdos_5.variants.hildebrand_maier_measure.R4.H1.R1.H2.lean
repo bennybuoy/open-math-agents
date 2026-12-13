@@ -1,0 +1,4 @@
+import OMAReductions.R_Erdos5_erdos_5_variants_hildebrand_maier_measure_R4_H1_R1
+
+theorem OMA.solution : OMA.R_Erdos5_erdos_5_variants_hildebrand_maier_measure_R4_H1_R1.H2 := by
+  exact OMA.R_Erdos5_erdos_5_variants_hildebrand_maier_measure_R4_H1_R1.extraction
